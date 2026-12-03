@@ -1,0 +1,126 @@
+/* Nlithx — টুল পেজের বাড়তি স্টাইল (style.css ছোঁয়া হয়নি) */
+.tool-hero { background: linear-gradient(120deg, var(--slate), var(--indigo) 70%, var(--violet)); color: #fff; padding: 44px 0 40px; }
+.tool-hero h1 { color: #fff; font-size: clamp(26px, 4vw, 38px); margin: 10px 0 8px; }
+.tool-hero p { color: #e0e7ff; max-width: 720px; }
+.demo-badge { display: inline-block; background: rgba(20,184,166,.2); color: #5eead4; border: 1px solid rgba(94,234,212,.55); font-size: 13px; font-weight: 700; border-radius: 999px; padding: 4px 14px; letter-spacing: .5px; }
+.tool-wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+.tool-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 26px; margin: 28px 0; }
+.tool-card h2 { font-size: 21px; margin-bottom: 6px; }
+.tool-card > p { font-size: 15px; margin-bottom: 18px; }
+.tool-label { display: block; font-weight: 600; color: var(--ink); font-size: 14.5px; margin-bottom: 6px; }
+.tool-input, .tool-select { width: 100%; padding: 11px 13px; border: 1px solid var(--line); border-radius: 10px; font-family: inherit; font-size: 15px; color: var(--ink); background: #fff; }
+.tool-input:focus, .tool-select:focus { outline: 2px solid var(--indigo); outline-offset: 1px; border-color: var(--indigo); }
+.form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.btn-danger { background: #fff; border: 1px solid #fecaca; color: #b91c1c; }
+.btn-danger:hover { border-color: #ef4444; }
+.btn-ghost { background: #f1f5f9; border: 1px solid var(--line); color: var(--ink); }
+.btn-ghost:hover { border-color: var(--indigo); color: var(--indigo); }
+.btn-sm2 { padding: 7px 14px; font-size: 13.5px; }
+.tool-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+.result-box { margin-top: 22px; border-radius: 14px; padding: 22px; background: #eef2ff; border: 1px solid #c7d2fe; text-align: center; }
+.result-box .big { font-size: clamp(34px, 6vw, 48px); font-weight: 800; color: var(--indigo); line-height: 1.1; }
+.result-box .sub { color: var(--ink); font-weight: 600; margin-top: 4px; }
+.result-box .detail { font-size: 14.5px; margin-top: 8px; }
+.result-box.warn { background: #fef3c7; border-color: #fde68a; }
+.result-box.warn .big { color: #92400e; font-size: 26px; }
+.result-box.fail { background: #fee2e2; border-color: #fecaca; }
+.result-box.fail .big { color: #b91c1c; }
+.grade-pill { display: inline-block; background: var(--teal); color: #fff; font-weight: 700; border-radius: 999px; padding: 3px 14px; margin-top: 8px; }
+.grade-table { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 8px; }
+.grade-table th, .grade-table td { border: 1px solid var(--line); padding: 9px 12px; text-align: left; }
+.grade-table th { background: #eef2ff; color: var(--ink); }
+.grade-table tr:nth-child(even) td { background: #f8fafc; }
+.sem-block { border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 16px; background: #f8fafc; }
+.sem-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+.sem-head h3 { font-size: 18px; }
+.course-row { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 10px; align-items: center; margin-bottom: 10px; }
+.course-row .btn { padding: 8px 12px; }
+.subject-row { display: grid; grid-template-columns: 1fr 150px 110px; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--line); }
+.subject-row:last-child { border-bottom: 0; }
+.subject-row .subj-name { color: var(--ink); font-weight: 500; }
+.subject-row .subj-grade { font-weight: 700; color: var(--teal-dark); text-align: center; font-size: 14px; }
+.marks-note { font-size: 13.5px; color: var(--body); }
+.faq-list details { background: #fff; border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; padding: 0 18px; }
+.faq-list summary { cursor: pointer; font-weight: 600; color: var(--ink); padding: 15px 0; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; font-size: 22px; color: var(--indigo); font-weight: 700; flex: 0 0 auto; }
+.faq-list details[open ] summary::after { content: "−"; }
+.faq-list details p { padding: 0 0 16px; font-size: 15px; }
+.related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.related-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow); color: inherit; transition: transform .15s ease, box-shadow .15s ease; }
+.related-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); text-decoration: none; }
+.related-card h3 { font-size: 17px; margin: 10px 0 4px; }
+.related-card p { font-size: 14px; }
+.related-icon { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: #eef2ff; color: var(--indigo); }
+.related-icon svg { width: 24px; height: 24px; }
+.tool-note { background: #f0fdfa; border: 1px solid #99f6e4; color: #115e59; border-radius: 10px; padding: 12px 16px; font-size: 14.5px; margin-top: 16px; }
+.tool-error { background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; border-radius: 10px; padding: 12px 16px; font-size: 14.5px; margin-top: 16px; }
+.explain-list { padding-left: 20px; }
+.explain-list li { margin-bottom: 8px; }
+.explain-list code, .formula { background: #eef2ff; color: var(--indigo); border-radius: 6px; padding: 2px 8px; font-family: 'Inter', monospace; font-size: 14px; }
+.formula-block { background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 10px; padding: 14px 18px; font-weight: 600; color: var(--ink); margin: 12px 0; overflow-x: auto; white-space: nowrap; }
+/* ছবি থেকে PDF */
+.drop-zone { border: 2px dashed #c7d2fe; border-radius: 14px; padding: 34px 20px; text-align: center; background: #f8fafc; cursor: pointer; transition: border-color .15s ease, background .15s ease; }
+.drop-zone:hover, .drop-zone.drag { border-color: var(--indigo); background: #eef2ff; }
+.drop-zone svg { width: 44px; height: 44px; color: var(--indigo); margin: 0 auto 10px; }
+.drop-zone p { margin-bottom: 4px; color: var(--ink); font-weight: 600; }
+.drop-zone small { color: var(--body); }
+.thumb-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 20px; }
+.thumb-card { border: 1px solid var(--line); border-radius: 12px; padding: 12px; background: #fff; }
+.thumb-card img { width: 100%; height: 150px; object-fit: contain; background: #f1f5f9; border-radius: 8px; }
+.thumb-card .thumb-name { font-size: 13.5px; font-weight: 600; color: var(--ink); margin: 8px 0 10px; word-break: break-all; }
+.slider-row { display: grid; grid-template-columns: 64px 1fr 42px; gap: 8px; align-items: center; font-size: 13px; color: var(--ink); margin-bottom: 6px; }
+.slider-row input[type="range"] { width: 100%; accent-color: var(--indigo); }
+.thumb-btns { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.thumb-btns .btn { padding: 6px 10px; font-size: 12.5px; }
+.print-area { display: none; }
+@media print {
+  .site-header, .site-footer, .tool-actions, .no-print { display: none !important; }
+  .print-area { display: block; }
+  .print-area img { max-width: 100%; page-break-after: always; }
+}
+@media (max-width: 640px) {
+  .tool-card { padding: 18px; }
+  .course-row { grid-template-columns: 1fr 1fr; }
+  .course-row .tool-input:first-child { grid-column: 1 / -1; }
+  .subject-row { grid-template-columns: 1fr 110px; }
+  .subject-row .subj-grade { grid-column: 2; grid-row: 1; }
+  .form-grid-2 { grid-template-columns: 1fr; }
+}
+
+/* ===== নতুন টুল লেআউট (২০২৬-১২-০৩) — শুধু এই অংশে নতুন ক্লাস ===== */
+/* বড় ড্র্যাগ-ড্রপ বক্স */
+.drop-zone-lg { padding: 52px 20px; min-height: 220px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.drop-zone-lg.drag { border-color: var(--indigo); background: #eef2ff; box-shadow: 0 0 0 4px rgba(79, 70, 229, .12); }
+/* ৪ ধাপের how-it-works */
+.steps-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 14px; }
+.step-card { border: 1px solid var(--line); border-radius: 12px; padding: 18px 16px; background: #f8fafc; }
+.step-num { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: var(--indigo); color: #fff; font-weight: 800; font-size: 16px; margin-bottom: 10px; }
+.step-card h3 { font-size: 16px; margin-bottom: 4px; }
+.step-card p { font-size: 14px; margin-bottom: 0; }
+/* ছবি প্রিভিউ মডাল */
+.preview-modal { position: fixed; inset: 0; z-index: 60; background: rgba(15, 23, 42, .75); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.preview-modal[hidden] { display: none; }
+.preview-box { background: #fff; border-radius: 16px; max-width: 860px; width: 100%; max-height: 86vh; overflow: auto; padding: 22px; }
+.preview-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.preview-head h3 { font-size: 19px; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+.preview-grid img { width: 100%; height: 150px; object-fit: contain; background: #f1f5f9; border: 1px solid var(--line); border-radius: 10px; }
+/* নিচে আটকে থাকা সারাংশ বার */
+.sticky-summary { position: sticky; bottom: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; background: #eef2ff; border: 1px solid #c7d2fe; border-radius: 12px; padding: 14px 18px; margin-top: 20px; box-shadow: 0 -4px 18px rgba(15, 23, 42, .08); }
+.sticky-summary .sum-item { font-size: 15px; color: var(--ink); }
+.sticky-summary .sum-item b { font-size: 20px; color: var(--indigo); }
+.sticky-summary .sum-label { display: block; font-size: 13px; color: var(--body); font-weight: 600; }
+/* সেমিস্টার হেডারে লাইভ GPA */
+.sem-gpa { display: inline-block; background: #eef2ff; border: 1px solid #c7d2fe; color: var(--indigo); font-weight: 800; font-size: 14px; border-radius: 999px; padding: 4px 12px; margin-left: 8px; white-space: nowrap; }
+.sem-head-left { display: flex; align-items: center; flex-wrap: wrap; gap: 4px; }
+/* ফলাফল প্যানেল */
+.result-panel { border: 1px solid #c7d2fe; border-radius: 14px; background: #f8fafc; padding: 20px; margin-top: 20px; }
+.result-panel h3 { font-size: 18px; margin-bottom: 10px; }
+.result-panel .result-box { margin-top: 0; }
+@media (max-width: 640px) {
+  .steps-grid { grid-template-columns: 1fr 1fr; }
+  .drop-zone-lg { padding: 36px 16px; min-height: 180px; }
+  .sticky-summary { padding: 12px 14px; }
+}
